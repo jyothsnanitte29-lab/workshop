@@ -1,5 +1,7 @@
 cs 
 civil
 mech
-
+electrical
 csc
+biotech
+cyber
